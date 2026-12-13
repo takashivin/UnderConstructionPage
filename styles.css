@@ -112,6 +112,9 @@ button {
   border: none;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
 }
 
 [hidden] {
@@ -148,6 +151,10 @@ button {
   width: 100%;
   max-width: clamp(290px, 76vw, 440px);
   margin-bottom: clamp(18px, 3.2vh, 28px);
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  pointer-events: none;
 }
 
 .scene-svg {
@@ -155,6 +162,11 @@ button {
   width: 100%;
   height: auto;
   overflow: visible;
+}
+
+.scene-svg text {
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .card-drop-shadow {
@@ -259,7 +271,7 @@ button {
 }
 
 .view-wireframe,
-.view-404 {
+.view-503 {
   transform-box: fill-box;
   transform-origin: center;
   transition:
@@ -272,17 +284,17 @@ button {
   transform: scale(1);
 }
 
-.view-404 {
+.view-503 {
   opacity: 0;
   transform: translateY(4px) scale(0.92);
 }
 
-.is-404 .view-wireframe {
+.is-503 .view-wireframe {
   opacity: 0;
   transform: scale(0.95);
 }
 
-.is-404 .view-404 {
+.is-503 .view-503 {
   opacity: 1;
   transform: translateY(0) scale(1);
   animation: err-bump 0.34s cubic-bezier(0.4, 0, 0.2, 1);
@@ -305,7 +317,7 @@ button {
 
 .err-label-desktop {
   font-family: var(--font-sans);
-  font-size: 8.5px;
+  font-size: 7.4px;
   font-weight: 500;
   fill: var(--text-secondary);
 }
@@ -379,6 +391,10 @@ button {
   font-weight: 400;
   color: var(--text-secondary);
   margin-bottom: clamp(22px, 3.6vh, 30px);
+}
+
+.subtext.no-cta {
+  margin-bottom: 0;
 }
 
 .cta-btn {
@@ -505,6 +521,30 @@ button {
   justify-content: space-between;
   gap: 12px;
   margin-bottom: 18px;
+}
+
+.modal-heading {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.modal-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background-color: var(--mockup-accent-soft);
+  color: var(--g-blue);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.modal-icon svg {
+  width: 18px;
+  height: 18px;
 }
 
 .modal-title {
@@ -883,7 +923,7 @@ button {
   .side-dot,
   .cta-pulse,
   .view-wireframe,
-  .view-404,
+  .view-503,
   .g-shape,
   .twinkle {
     animation: none !important;
@@ -893,7 +933,7 @@ button {
     opacity: 1;
   }
 
-  .view-404 {
+  .view-503 {
     opacity: 0;
   }
 }
