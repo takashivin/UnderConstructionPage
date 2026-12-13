@@ -21,7 +21,7 @@ A lightweight, Material 3–inspired static **Under Construction** template buil
 
 ## What Is This?
 
-A zero-dependency static website template designed to serve as a clean placeholder while your main site is being built or maintained. No frameworks, no bundlers, and no build steps required — edit `config.js` and deploy anywhere static files are supported.
+A zero-dependency static website template designed to serve as a clean placeholder while your main site is being built or maintained. No frameworks, no bundlers, and no build steps required — edit `CONFIG` at the top of `app.js` and deploy anywhere static files are supported.
 
 ## Use Cases
 
@@ -33,8 +33,8 @@ A zero-dependency static website template designed to serve as a clean placehold
 
 - **Automatic Light & Dark Mode** — Syncs in real time with the user's device preference (`prefers-color-scheme`), including mobile browser chrome (`theme-color`) and all SVG artwork tokens.
 - **Animated SVG Artwork** — Floating desktop & mobile wireframes with shimmer placeholders, marching dashed arrows, and randomized independent **503 Service Unavailable** status transitions.
-- **Centralized Configuration (`config.js`)** — Manage all copy, animation timings, and feature toggles from three grouped sections (`page`, `animation`, `feedback`).
-- **Lazy-Loaded Feedback Module (`feedback.js`)** — When `CONFIG.feedback.enabled` is `false`, the button and modal are removed from the DOM and `feedback.js` is never downloaded by the browser.
+- **Centralized Configuration (`app.js`)** — Manage all copy, animation timings, and feature toggles from three grouped sections (`page`, `animation`, `feedback`) inside `CONFIG` at the top of `app.js`.
+- **Toggleable Feedback Modal** — When `CONFIG.feedback.enabled` is `false`, the feedback button and modal are removed from the DOM and no Supabase preconnect or API code is executed.
 - **Interactive Submit Morph** — Pill button collapses into a paper-plane circle, launches left-to-right inside the modal, turns into a checkmark, and morphs upward into the final confirmation state.
 - **Secure Supabase Integration** — Uses a publishable key (`sb_publishable_`) with strict insert-only RLS policies defined in `schema.sql`.
 - **Responsive & Accessible** — Scales cleanly across mobile (including compact & landscape screens), tablet, and desktop, prevents orphaned trailing words on the subtext, respects `prefers-reduced-motion`, and disables accidental text selection on artwork and buttons.
@@ -45,9 +45,7 @@ A zero-dependency static website template designed to serve as a clean placehold
 .
 ├── index.html      # Page markup, animated SVG scene, Open Graph metadata & modal shell
 ├── styles.css      # Material 3 styling, Light/Dark themes, responsive rules & animations
-├── config.js       # Centralized copy, animation settings, and feature toggles
-├── app.js          # Theme sync, random 503 animation loop, and dynamic module loader
-├── feedback.js     # Feedback modal logic, submit animation, and Supabase REST client
+├── app.js          # Centralized CONFIG, theme sync, 503 animation & Supabase feedback modal
 ├── schema.sql      # Supabase table schema & insert-only RLS policies
 ├── preview.jpg     # Open Graph / Twitter Card preview image (16:9)
 ├── favicon.png     # Browser tab icon (replace this file to swap icons)
@@ -67,8 +65,8 @@ python3 -m http.server 8080
 
 Then visit `http://localhost:8080`.
 
-### 2. Customize via `config.js`
-Update page text, animation timing, or toggle the feedback feature in `config.js`:
+### 2. Customize via `CONFIG` (`app.js`)
+Update page text, animation timing, or toggle the feedback feature inside `CONFIG` at the top of `app.js`:
 
 ```js
 const CONFIG = {
@@ -106,7 +104,7 @@ const CONFIG = {
 ```
 
 > [!NOTE]
-> - Set `CONFIG.feedback.enabled` to `false` to disable the feedback button and prevent `feedback.js` from loading.
+> - Set `CONFIG.feedback.enabled` to `false` to remove the feedback button & modal and skip all API/preconnect initialization.
 > - Update the `<meta>` tags in `index.html` (`og:url`, `og:title`, `og:description`, `og:image`, and `twitter:*`) with your own domain and copy, since link-preview crawlers do not execute JavaScript.
 > - Replace `favicon.png` and `preview.jpg` with your own assets anytime without changing HTML references.
 
@@ -115,7 +113,7 @@ If you want to collect visitor feedback:
 
 1. Create a project in [Supabase](https://supabase.com).
 2. Open **SQL Editor**, paste the contents of [`schema.sql`](./schema.sql), and click **Run** to create the table with insert-only RLS policies.
-3. Update the endpoint URL and **publishable key** inside `feedback.js` to point to your own Supabase project.
+3. Update the endpoint URL and **publishable key** inside `app.js` to point to your own Supabase project.
 
 > [!IMPORTANT]
 > Always use a **publishable key (`sb_publishable_...`)** in client-side code. Never expose a **secret key (`sb_secret_...`)** in frontend JavaScript.
