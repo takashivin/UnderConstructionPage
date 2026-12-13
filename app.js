@@ -2,7 +2,7 @@ const CONFIG = {
   page: {
     title: 'Prima · Al-Fajar',
     headline: 'Situs sedang dalam pengembangan.',
-    subtext: 'Fitur ini sedang dalam tahap pengembangan oleh developer. Masukan dan saran Anda sangat membantu proses ini."',
+    subtext: 'Fitur ini sedang dalam tahap pengembangan oleh developer. Masukan dan saran Anda sangat membantu proses ini.',
     footer: 'primalfajar.my.id · Build 2026.12'
   },
   animation: {
