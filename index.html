@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="solo dev sedang kompe &amp; butuh saran." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#131314" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://primalfajar.my.id/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://primalfajar.my.id/" />
+  <meta property="og:site_name" content="primalfajar.my.id" />
+  <meta property="og:title" content="primalfajar.my.id — Situs sedang dalam pembangunan" />
+  <meta property="og:description" content="solo dev sedang kompe &amp; butuh saran." />
+  <meta property="og:image" content="https://primalfajar.my.id/preview.jpg" />
+  <meta property="og:image:secure_url" content="https://primalfajar.my.id/preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:alt" content="Tampilan halaman primalfajar.my.id yang sedang dalam pembangunan" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="primalfajar.my.id — Situs sedang dalam pembangunan" />
+  <meta name="twitter:description" content="solo dev sedang kompe &amp; butuh saran." />
+  <meta name="twitter:image" content="https://primalfajar.my.id/preview.jpg" />
+  <title>primalfajar.my.id</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <main class="center-stage">
+      <div class="hero-art" aria-hidden="true">
+        <svg
+          id="scene-svg"
+          class="scene-svg"
+          viewBox="0 0 460 276"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <defs>
+            <filter id="cardShadow" x="-16%" y="-14%" width="132%" height="136%">
+              <feDropShadow class="card-drop-shadow" dx="0" dy="8" stdDeviation="10" />
+            </filter>
+            <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop class="shimmer-stop-edge" offset="0%" />
+              <stop class="shimmer-stop-mid" offset="50%" />
+              <stop class="shimmer-stop-edge" offset="100%" />
+              <animateTransform
+                attributeName="gradientTransform"
+                type="translate"
+                from="-1 0"
+                to="1 0"
+                dur="2.4s"
+                repeatCount="indefinite"
+              />
+            </linearGradient>
+          </defs>
+
+          <g class="blob-layer">
+            <path
+              class="blob blob-blue"
+              d="M112 162C125 140 162 138 184 156C206 174 206 210 184 228C162 246 122 246 108 222C94 198 99 184 112 162Z"
+              fill="var(--blob-blue)"
+            />
+            <path
+              class="blob blob-yellow"
+              d="M254 58C278 46 312 56 324 80C336 104 322 134 298 142C274 150 246 132 238 108C230 84 230 70 254 58Z"
+              fill="var(--blob-yellow)"
+            />
+            <path
+              class="blob blob-red"
+              d="M294 192C314 182 344 194 352 216C360 238 344 260 320 262C296 264 276 246 274 224C272 202 274 202 294 192Z"
+              fill="var(--blob-red)"
+            />
+            <ellipse cx="164" cy="244" rx="14" ry="8" transform="rotate(-18 164 244)" fill="var(--blob-blue)" />
+            <circle cx="68" cy="144" r="5" fill="var(--blob-blue)" />
+          </g>
+
+          <g class="arrows-layer" stroke="var(--arrow-color)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path class="dash-flow" d="M158 50 Q180 51 186 68" stroke-dasharray="4 4" />
+            <path d="M181.5 64.5 L186.2 69 L188.8 63" />
+
+            <path class="dash-flow dash-delay-1" d="M98 112 Q100 130 116 135" stroke-dasharray="4 4" />
+            <path d="M111.5 131 L117 135.2 L112 138.8" />
+
+            <path class="dash-flow dash-delay-2" d="M312 60 Q290 54 277 67" stroke-dasharray="4 4" />
+            <path d="M277.5 61.5 L276.5 68 L283 66.8" />
+
+            <path class="dash-flow dash-delay-3" d="M362 158 Q376 146 373 128" stroke-dasharray="4 4" />
+            <path d="M369.5 132.8 L372.8 127.2 L376.8 132.2" />
+          </g>
+
+          <g id="desktop-mockup" class="browser-float" filter="url(#cardShadow)">
+            <rect
+              x="122"
+              y="74"
+              width="196"
+              height="142"
+              rx="10"
+              fill="var(--mockup-bg)"
+              stroke="var(--mockup-border)"
+              stroke-width="1.4"
+            />
+            <path
+              d="M122.7 84C122.7 78.8 126.8 74.7 132 74.7H308C313.2 74.7 317.3 78.8 317.3 84V95H122.7V84Z"
+              fill="var(--mockup-bar)"
+            />
+            <line x1="122.7" y1="95" x2="317.3" y2="95" stroke="var(--mockup-border)" stroke-width="1" />
+            <circle cx="135" cy="85" r="2.8" fill="var(--g-red)" />
+            <circle cx="145" cy="85" r="2.8" fill="var(--g-yellow)" />
+            <circle cx="155" cy="85" r="2.8" fill="var(--g-green)" />
+
+            <g class="view-wireframe">
+              <line x1="186" y1="95" x2="186" y2="215.3" stroke="var(--mockup-divider)" stroke-width="1" />
+              <rect x="131" y="104" width="46" height="17" rx="4.5" fill="var(--mockup-accent-soft)" />
+              <circle cx="140" cy="112.5" r="4" fill="var(--g-blue)" opacity="0.72" />
+              <rect x="148" y="110.5" width="22" height="4" rx="2" fill="var(--g-blue)" opacity="0.32" />
+
+              <circle class="side-dot sd-1" cx="137" cy="133" r="2.7" fill="var(--g-red)" />
+              <rect x="145" y="131" width="28" height="4" rx="2" fill="var(--mockup-skeleton)" />
+
+              <circle class="side-dot sd-2" cx="137" cy="146" r="2.7" fill="var(--g-yellow)" />
+              <rect x="145" y="144" width="22" height="4" rx="2" fill="var(--mockup-skeleton)" />
+
+              <circle class="side-dot sd-3" cx="137" cy="159" r="2.7" fill="var(--g-green)" />
+              <rect x="145" y="157" width="26" height="4" rx="2" fill="var(--mockup-skeleton)" />
+
+              <rect
+                class="wire-box"
+                x="195"
+                y="104"
+                width="112"
+                height="48"
+                rx="6"
+                fill="var(--mockup-wire-fill)"
+                stroke="var(--mockup-wire-stroke)"
+                stroke-width="1.3"
+                stroke-dasharray="4 3.5"
+              />
+              <rect
+                class="wire-box wire-box-alt"
+                x="195"
+                y="160"
+                width="52"
+                height="46"
+                rx="6"
+                fill="var(--mockup-wire-fill)"
+                stroke="var(--mockup-wire-stroke)"
+                stroke-width="1.3"
+                stroke-dasharray="4 3.5"
+              />
+              <rect
+                class="wire-box"
+                x="255"
+                y="160"
+                width="52"
+                height="46"
+                rx="6"
+                fill="var(--mockup-wire-fill)"
+                stroke="var(--mockup-wire-stroke)"
+                stroke-width="1.3"
+                stroke-dasharray="4 3.5"
+              />
+            </g>
+
+            <g class="view-404">
+              <rect x="176" y="115" width="88" height="81" rx="10" fill="var(--mockup-wire-fill)" />
+              <text class="err-code-desktop" x="220" y="156" text-anchor="middle">404</text>
+              <text class="err-label-desktop" x="220" y="172" text-anchor="middle">Page Not Found</text>
+              <rect x="198" y="182" width="44" height="5" rx="2.5" fill="var(--g-red)" opacity="0.28" />
+            </g>
+          </g>
+
+          <g id="mobile-mockup" class="mobile-float" filter="url(#cardShadow)">
+            <rect
+              x="266"
+              y="128"
+              width="82"
+              height="118"
+              rx="12"
+              fill="var(--mockup-bg)"
+              stroke="var(--mockup-border)"
+              stroke-width="1.4"
+            />
+            <g class="view-wireframe">
+              <rect x="276" y="139" width="62" height="44" rx="6" fill="url(#shimmerGrad)" />
+              <rect x="276" y="193" width="44" height="5" rx="2.5" fill="var(--mockup-skeleton-strong)" />
+              <rect x="276" y="203" width="56" height="4" rx="2" fill="var(--mockup-skeleton)" />
+              <rect x="276" y="212" width="38" height="4" rx="2" fill="var(--mockup-skeleton)" />
+              <rect class="cta-pulse" x="276" y="224" width="34" height="11" rx="5.5" fill="var(--g-blue)" />
+            </g>
+
+            <g class="view-404">
+              <circle cx="307" cy="158" r="10" fill="var(--g-red)" opacity="0.14" />
+              <text class="err-bang-mobile" x="307" y="162.5" text-anchor="middle">!</text>
+              <text class="err-code-mobile" x="307" y="191" text-anchor="middle">404</text>
+              <rect x="287" y="200" width="40" height="4" rx="2" fill="var(--mockup-skeleton)" />
+              <rect x="289" y="214" width="36" height="10" rx="5" fill="var(--g-red)" />
+            </g>
+          </g>
+
+          <g class="shapes-layer">
+            <g class="g-shape shape-1">
+              <circle cx="136" cy="48" r="15.5" fill="var(--g-blue)" />
+            </g>
+
+            <g class="g-shape shape-2">
+              <rect x="82" y="72" width="28" height="28" rx="6" transform="rotate(-11 96 86)" fill="var(--g-red)" />
+            </g>
+
+            <g class="g-shape shape-3">
+              <path
+                d="M72 162C72 158.6 75.7 156.6 78.6 158.4L103.8 174.1C106.5 175.8 106.4 179.8 103.6 181.3L78.4 195.1C75.5 196.7 72 194.6 72 191.3V162Z"
+                fill="var(--g-yellow)"
+              />
+            </g>
+
+            <g class="g-shape shape-4">
+              <rect
+                x="105"
+                y="212"
+                width="54"
+                height="22"
+                rx="11"
+                transform="rotate(42 132 223)"
+                fill="var(--g-green)"
+              />
+            </g>
+
+            <g class="g-shape shape-5">
+              <path
+                d="M276 34C277.8 32.1 281.1 33.4 281.1 36.1L281.1 52.3C281.1 54.6 278.5 56 276.6 54.6L263.5 45.2C261.7 43.9 261.9 41.1 263.8 40L276 34Z"
+                fill="var(--g-yellow)"
+              />
+            </g>
+
+            <g class="g-shape shape-6">
+              <rect
+                x="312"
+                y="56"
+                width="54"
+                height="22"
+                rx="11"
+                transform="rotate(52 339 67)"
+                fill="var(--g-green)"
+              />
+            </g>
+
+            <g class="g-shape shape-5">
+              <circle cx="348" cy="112" r="3.6" fill="var(--g-blue)" />
+              <circle cx="360" cy="112" r="3.6" fill="var(--g-red)" />
+              <circle cx="372" cy="112" r="3.6" fill="var(--g-yellow)" />
+              <circle cx="384" cy="112" r="3.6" fill="var(--g-green)" />
+            </g>
+
+            <circle class="twinkle t-1" cx="212" cy="48" r="2.8" fill="var(--g-yellow)" />
+            <circle class="twinkle t-2" cx="212" cy="238" r="2.5" fill="var(--g-red)" />
+            <circle class="twinkle t-3" cx="368" cy="190" r="2.6" fill="var(--g-green)" />
+            <circle class="twinkle t-4" cx="394" cy="158" r="2.3" fill="var(--g-red)" />
+            <circle class="twinkle t-2" cx="108" cy="54" r="2.4" fill="var(--mockup-border)" />
+            <circle class="twinkle t-1" cx="316" cy="94" r="2.2" fill="var(--mockup-border)" />
+          </g>
+        </svg>
+      </div>
+
+      <h1 class="headline">Situs sedang dalam pembangunan</h1>
+      <p class="subtext">Solo dev sedang kompe & butuh saran.</p>
+
+      <button type="button" id="open-feedback-btn" class="cta-btn">
+        <svg class="cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+        </svg>
+        <span>Berikan Saran</span>
+      </button>
+    </main>
+
+    <footer class="site-footer">
+      <span>primalfajar.my.id · Build 2026.12</span>
+    </footer>
+  </div>
+
+  <div id="feedback-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-body">
+        <div class="modal-header">
+          <h2 id="modal-title" class="modal-title">Berikan Saran</h2>
+          <button type="button" id="close-modal-btn" class="modal-close" aria-label="Tutup">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <form id="feedback-form" class="feedback-form" novalidate>
+          <div id="form-fields" class="form-fields">
+            <div class="field">
+              <label for="input-nama" class="field-label">Nama <span class="optional">(opsional)</span></label>
+              <input
+                id="input-nama"
+                name="nama"
+                type="text"
+                class="field-input"
+                maxlength="80"
+                placeholder="Anonim"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="field">
+              <label for="input-saran" class="field-label">Saran</label>
+              <textarea
+                id="input-saran"
+                name="pesan"
+                class="field-textarea"
+                rows="4"
+                maxlength="1000"
+                placeholder="Tulis saran kamu di sini..."
+                required
+              ></textarea>
+            </div>
+
+            <p id="form-error" class="form-error" role="alert" hidden></p>
+          </div>
+
+          <div id="modal-actions" class="modal-actions">
+            <button type="submit" id="submit-feedback-btn" class="btn-submit" aria-label="Kirim saran">
+              <span class="btn-plane-wrap" aria-hidden="true">
+                <svg class="send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 2 11 13" />
+                  <path d="M22 2 15 22 11 13 2 9 22 2z" />
+                </svg>
+              </span>
+              <span class="btn-label">Kirim Saran</span>
+              <span class="btn-check-wrap" aria-hidden="true">
+                <svg class="btn-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline class="check-stroke" points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+            </button>
+          </div>
+
+          <div id="success-copy" class="success-copy" hidden>
+            <p class="success-title">Saran terkirim</p>
+            <p class="success-desc">Terima kasih atas masukannya.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
